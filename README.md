@@ -5,14 +5,17 @@ tree ensembles, additive explanations and candidate MITRE ATT&CK mappings.
 
 ## Software version
 
-Current software: **0.4.2**. Repository: https://github.com/matrupriya2048/X-ERD
-Archived software version 0.4.2: https://doi.org/10.5281/zenodo.24190787
+Version **0.5.0** adds the EN2025 target-data learning curve and the inventory of
+documented MLRan official-test evaluations. The [figure sources](figure_sources/README.md)
+regenerate six manuscript and supplementary panels or figures. See [the learning-curve protocol and
+reproduction commands](learning_curve/README.md) and [the test reuse
+inventory](test_reuse_audit/test_reuse_audit.json). The released archive contains
+the scripts, subset order and individual scores for all 17 fits. Download the
+two checksum-verified MLRan inputs as described in the learning-curve README.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24190787.svg)](https://doi.org/10.5281/zenodo.24190787)
-
-The archive corresponds to tag `v0.4.2`, commit
-`053c811a769ec28b33f0d8dfe861a389de380b38`. Later citation-only changes
-on the main branch do not alter that archived software snapshot.
+The [Zenodo software record](https://doi.org/10.5281/zenodo.24190786) links the
+archived versions. The original benchmark and adaptation experiments are also
+available in [version 0.4.2](https://doi.org/10.5281/zenodo.24190787).
 
 ## Layout and reproduction
 

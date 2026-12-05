@@ -1,0 +1,50 @@
+{
+  "verified_per_report_decisions": 5797,
+  "verified_cohort_by_fit_results": 34,
+  "verified_cohort_by_size_summaries": 14,
+  "exact_vector_counts": {
+    "EN2025_development": {
+      "reports": 634,
+      "unique_vectors": 526,
+      "largest_vector_group": 11
+    },
+    "EN2025_holdout": {
+      "reports": 283,
+      "unique_vectors": 226,
+      "largest_vector_group": 18
+    },
+    "Zirari": {
+      "reports": 58,
+      "unique_vectors": 57,
+      "largest_vector_group": 2
+    }
+  },
+  "size_25_by_subset_seed": {
+    "20261205": {
+      "unique_vectors": 25,
+      "largest_vector_group": 1
+    },
+    "20261206": {
+      "unique_vectors": 25,
+      "largest_vector_group": 1
+    },
+    "20261207": {
+      "unique_vectors": 25,
+      "largest_vector_group": 1
+    }
+  },
+  "training_evaluation_exact_vector_overlaps_all_cohort_pairs": 0,
+  "zirari_reports_changing_binary_decision_across_fits": 0,
+  "verified_endpoint": {
+    "EN2025": {
+      "n": 283,
+      "binary_disagreements": 0,
+      "maximum_absolute_probability_difference": 8.548717289613705e-15
+    },
+    "Zirari": {
+      "n": 58,
+      "binary_disagreements": 0,
+      "maximum_absolute_probability_difference": 6.5503158452884236e-15
+    }
+  }
+}

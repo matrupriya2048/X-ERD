@@ -1,0 +1,32 @@
+{
+  "architecture_revision.png": {
+    "width": 2429,
+    "height": 898,
+    "rgba_pixel_sha256": "9f727ce21347d182182ac4a2a8e89c8e7150187d77cf6d3b3b527d126851276e"
+  },
+  "final_pair_external_validation.png": {
+    "width": 2517,
+    "height": 821,
+    "rgba_pixel_sha256": "18d523326e68431fe15cf49f64d84227e35a844683a0b3a73798fbb070e07896"
+  },
+  "corruption.png": {
+    "width": 3000,
+    "height": 1125,
+    "rgba_pixel_sha256": "439c9561e3e39c25b0c524da2be3502e707c3a73f78b72c0845ea2beed6b41c1"
+  },
+  "cv_corrected.png": {
+    "width": 2000,
+    "height": 1000,
+    "rgba_pixel_sha256": "44b321834ba46a57a7ddb0f21d7e8c506a63c5dc68a7a945092006a65895246a"
+  },
+  "temporal_strict.png": {
+    "width": 2750,
+    "height": 1000,
+    "rgba_pixel_sha256": "e69c71a1384fe1ceca3cb58f4e7e46e55201ef8666f79c4b483edc98297c48e8"
+  },
+  "threshold_stability.png": {
+    "width": 3000,
+    "height": 1125,
+    "rgba_pixel_sha256": "97ba4630cadcdd93bc0ddc28218fe2f2b1c3ae829b5a10a45a4e1e6fc4df3835"
+  }
+}

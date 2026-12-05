@@ -1,0 +1,109 @@
+{
+  "documented_stage_lower_bound": 8,
+  "unit": "One archived fitted-model evaluation protocol, grouping its models and seeds",
+  "scope": "Excludes repeated executions, threshold and calibration analyses, masking, explanation and reproduction checks. An exhaustive lifetime invocation count is unavailable.",
+  "stages": [
+    {
+      "stage": "Source benchmark",
+      "file": "X_ERD_Reviewer_Revision/results/test_predictions.csv",
+      "records": 975,
+      "scores": [
+        "RF",
+        "XGB",
+        "LGB",
+        "RF+XGB",
+        "RF+LGB",
+        "XGB+LGB",
+        "X-ERD",
+        "LogisticRegression",
+        "ExtraTrees"
+      ],
+      "sha256": "9dea01e897e35b6de9c2034e84b85938557cdfb2d2b868fb6df356da4ef8e8a8"
+    },
+    {
+      "stage": "Published-method comparisons",
+      "file": "X_ERD_Reviewer_Revision/results/extended/published_predictions.csv",
+      "records": 975,
+      "scores": [
+        "MLRan-LGB",
+        "MLRan-DT",
+        "MLRan-LR",
+        "MLRan-RF",
+        "MLRan-ET",
+        "EldeRan-adapted",
+        "RANSEC-stack-adapted",
+        "RANSEC-vote-adapted"
+      ],
+      "sha256": "f3931f4f8e982ff943553515ca56f93b41c424bb1735b17fef6ecfe86fea85c5"
+    },
+    {
+      "stage": "Training-selected stack",
+      "file": "X_ERD_Reviewer_Revision/results/extended/optimized_test_predictions.csv",
+      "records": 975,
+      "scores": [
+        "RF",
+        "XGB",
+        "LGB",
+        "RF+XGB",
+        "RF+LGB",
+        "XGB+LGB",
+        "X-ERD"
+      ],
+      "sha256": "19f35cce7f5c8a52474187ba84d5c95e1a3f7bf3e6437c2589b6882e18be8de2"
+    },
+    {
+      "stage": "Source passthrough",
+      "file": "X_ERD_Reviewer_Revision/results/extended/residual_test_predictions.csv",
+      "records": 975,
+      "scores": [
+        "RF",
+        "XGB",
+        "LGB",
+        "RF+XGB",
+        "RF+LGB",
+        "XGB+LGB",
+        "X-ERD",
+        "Training-selected LR"
+      ],
+      "sha256": "dc259ede64875218e563640c6f2ef6bef38b23a3750254222213315815e42906"
+    },
+    {
+      "stage": "Nunes adaptation",
+      "file": "X_ERD_Reviewer_Revision/results/remediation/official_test_predictions.csv",
+      "records": 975,
+      "scores": [
+        "RF",
+        "XGB",
+        "LGB",
+        "RF+XGB",
+        "RF+LGB",
+        "XGB+LGB",
+        "X-ERD"
+      ],
+      "sha256": "7c03528a9db953a8a7ad53553149f6a59bbfdf159b0bd3d84bb9799fac22f4e6"
+    },
+    {
+      "stage": "Final adapted pair",
+      "file": "X_ERD_Evidence_Followup/multicollection/official_reused_regression_predictions.csv",
+      "records": 975,
+      "scores": [
+        "probability"
+      ],
+      "sha256": "79604e4a83e6fd50e987ef2bd7ff7a84912a5ddf78001161bc59e97ffb7e64b6"
+    },
+    {
+      "stage": "Reduced feature refits",
+      "file": "X_ERD_Reviewer_Revision/results/artifact_ablation.json",
+      "records": 975,
+      "full_split_metric_rows": 14,
+      "sha256": "8e82ce2d5bd8728b6ba1482d0f25122303fe95e4e1437362fae6987379572610"
+    },
+    {
+      "stage": "Tabular neural control",
+      "file": "X_ERD_Reviewer_Revision/results/neural_control.json",
+      "records": 975,
+      "full_split_metric_rows": 5,
+      "sha256": "72d95838f727fd6b6f840817ce1fe9c24c2ddb4e88fca01fd6ac28b7e8e47e78"
+    }
+  ]
+}

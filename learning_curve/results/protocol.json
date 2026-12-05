@@ -1,0 +1,55 @@
+{
+  "base_release": "v0.4.2",
+  "sizes": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    400,
+    634
+  ],
+  "intermediate_subset_seeds": [
+    20261205,
+    20261206,
+    20261207
+  ],
+  "sampling": "Three nested uniform permutations of individual development reports, restored to archived order before fitting. Shared endpoints fitted once.",
+  "threshold": 0.5,
+  "source_n": 3905,
+  "nunes_n": 182,
+  "en2025_holdout_n": 283,
+  "zirari_ransomware_n": 58,
+  "fit": "RF100 + LightGBM100; 5-fold executable/vector-group OOF; logistic C10 with raw-feature passthrough; weights source1, external-benign3, inherited from previous development configuration. No candidate search or threshold selection on EN holdout.",
+  "en2025_holdout_type": "retrospective, publisher-labeled benign",
+  "unit": "one report",
+  "intervals": "per-fit two-sided exact binomial 95% intervals; intermediate spread is the observed min/max across subset permutations, no pooling",
+  "evaluation_scope": "Two separately collected endpoints; no CAPE ransomware recall measurement. The official MLRan test set is not read or scored.",
+  "input_sha256": {
+    "X_ERD_Reviewer_Revision/data/mlran/MLRan_X_train_RFE.csv": "8bf6eb3978272127978fcc198f75050c9d3a1adc9955c9bb0dd0f6d9928e5284",
+    "X_ERD_Reviewer_Revision/data/mlran/mlran_dataset_metadata.csv": "1cdb3180446d20dd0cc7fb24ae973fed281a37eb020b2191ff7566230035d3de",
+    "X_ERD_Reviewer_Revision/results/remediation/development_vectors.csv": "9291c0f2907bc4de0cd00876be1e9f8173855d0686cc269cf3cf55589413960d",
+    "X_ERD_Reviewer_Revision/results/remediation/ransomware_vectors.csv": "0d08b3f421cc88ba367a49e0e813837a7406b09545fcdce62004176a3e8adf99",
+    "X_ERD_Evidence_Followup/closure_results/en2025_translated_vectors.csv": "15341c5b8014479d1b463ec66691e1057c9a787999f9978d0c4f5218c66c5a09",
+    "X_ERD_Evidence_Followup/multicollection/protocol.json": "5dd03cae5184f22a1e84c6475a31693a961cf28abd795a488eb03ba1aa29b23a",
+    "X_ERD_Evidence_Followup/train_multicollection_pair.py": "8b85b5f762099d3b1419d6f3c850415a2a1cb930df419d991c8f69409b314090",
+    "X_ERD_Reviewer_Revision/src/xerd/models.py": "6b3550e7f573b783b977838c54856ce15006cc1667070376fec3e37275f269b6",
+    "X_ERD_Evidence_Followup/primary_pair.py": "0329f3f7a26b8b1e63ec7591c5542302da4c888bb4ddf7fec2c4c92099e80218",
+    "X_ERD_Reviewer_Revision/src/xerd/io.py": "e4cd6cedfde01a1527472ea786398738b26854234457b8dc973cea985b86ba46",
+    "X_ERD_Evidence_Followup/multicollection/en_retrospective_holdout_predictions.csv": "86235af6358558515f1c6c5e6071ffc63d5e43cc039436c7368a06b7ae3706d8",
+    "X_ERD_Evidence_Followup/multicollection/prior_zirari_ransomware_predictions.csv": "8682a83b57072c327a60b573923302de1c7bb207afa882d77dcada16a6c95322"
+  },
+  "run_script_sha256": "cca8f198c3cdd53ec04ca508f302940778044e586a07e7fad58fdbaafea0caf4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "python": "3.11.18",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.8.0"
+  }
+}

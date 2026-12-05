@@ -1,0 +1,89 @@
+{
+  "tested_utc": "2026-12-05T15:09:04.913690+00:00",
+  "source_release": "v0.4.2",
+  "commit": "053c811a769ec28b33f0d8dfe861a389de380b38",
+  "input_acquisition": "Published code and derived vectors from staged release v0.4.2 matched the saved Zenodo archive digest for each file; the two required MLRan inputs were downloaded again from their publisher (HTTP 200). All experiment input checksums match results/protocol.json.",
+  "inputs": {
+    "X_ERD_Evidence_Followup/closure_results/en2025_translated_vectors.csv": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "15341c5b8014479d1b463ec66691e1057c9a787999f9978d0c4f5218c66c5a09",
+      "bytes": 966340
+    },
+    "X_ERD_Evidence_Followup/multicollection/en_retrospective_holdout_predictions.csv": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "86235af6358558515f1c6c5e6071ffc63d5e43cc039436c7368a06b7ae3706d8",
+      "bytes": 6919
+    },
+    "X_ERD_Evidence_Followup/multicollection/prior_zirari_ransomware_predictions.csv": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "8682a83b57072c327a60b573923302de1c7bb207afa882d77dcada16a6c95322",
+      "bytes": 1236
+    },
+    "X_ERD_Evidence_Followup/multicollection/protocol.json": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "5dd03cae5184f22a1e84c6475a31693a961cf28abd795a488eb03ba1aa29b23a",
+      "bytes": 84619
+    },
+    "X_ERD_Evidence_Followup/primary_pair.py": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "0329f3f7a26b8b1e63ec7591c5542302da4c888bb4ddf7fec2c4c92099e80218",
+      "bytes": 3457
+    },
+    "X_ERD_Evidence_Followup/train_multicollection_pair.py": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "8b85b5f762099d3b1419d6f3c850415a2a1cb930df419d991c8f69409b314090",
+      "bytes": 5633
+    },
+    "X_ERD_Reviewer_Revision/data/mlran/MLRan_X_train_RFE.csv": {
+      "source": "https://zenodo.org/records/23403681/files/MLRan_X_train_RFE.csv?download=1",
+      "sha256": "8bf6eb3978272127978fcc198f75050c9d3a1adc9955c9bb0dd0f6d9928e5284",
+      "bytes": 3823883
+    },
+    "X_ERD_Reviewer_Revision/data/mlran/mlran_dataset_metadata.csv": {
+      "source": "https://zenodo.org/records/23403681/files/mlran_dataset_metadata.csv?download=1",
+      "sha256": "1cdb3180446d20dd0cc7fb24ae973fed281a37eb020b2191ff7566230035d3de",
+      "bytes": 1287438
+    },
+    "X_ERD_Reviewer_Revision/results/remediation/development_vectors.csv": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "9291c0f2907bc4de0cd00876be1e9f8173855d0686cc269cf3cf55589413960d",
+      "bytes": 215483
+    },
+    "X_ERD_Reviewer_Revision/results/remediation/ransomware_vectors.csv": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "0d08b3f421cc88ba367a49e0e813837a7406b09545fcdce62004176a3e8adf99",
+      "bytes": 61361
+    },
+    "X_ERD_Reviewer_Revision/src/xerd/__init__.py": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "a0fff0d7706ef915e7e6345f75386ad73f8f7c330a80c23783c9602e5e1ce3c7",
+      "bytes": 98
+    },
+    "X_ERD_Reviewer_Revision/src/xerd/io.py": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "e4cd6cedfde01a1527472ea786398738b26854234457b8dc973cea985b86ba46",
+      "bytes": 3278
+    },
+    "X_ERD_Reviewer_Revision/src/xerd/models.py": {
+      "source": "v0.4.2 release archive, checked against 2026-11-13 archive-file receipt",
+      "sha256": "6b3550e7f573b783b977838c54856ce15006cc1667070376fec3e37275f269b6",
+      "bytes": 2495
+    }
+  },
+  "runtime": "xerd-primary-pair:0.4.2",
+  "image_id": "sha256:7f2c02869f1dde98d83f7ae707132f67fd6b446cbfa0a0cb53deeaa7c59ed695",
+  "network_during_fits": "none",
+  "fresh_fits_in_rerun": 17,
+  "sample_predictions_compared": 5797,
+  "decision_disagreements": 0,
+  "maximum_absolute_probability_difference": 0.0,
+  "byte_identical_files": {
+    "subset_order.csv": true,
+    "summary.csv": true,
+    "per_fit.csv": true,
+    "learning_curve.pdf": true,
+    "protocol.json": true
+  },
+  "rerun_per_sample_prediction_sha256": "87975eba04fe8a9e8c1075c6a2b9e8aed14bf828626f78a09f1398c6da07d5db",
+  "primary_per_sample_prediction_sha256": "87975eba04fe8a9e8c1075c6a2b9e8aed14bf828626f78a09f1398c6da07d5db"
+}

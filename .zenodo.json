@@ -1,8 +1,8 @@
 {
-  "title": "X-ERD: primary-pair and multi-collection revision",
-  "version": "0.4.2",
+  "title": "X-ERD: Benchmark-to-collection transfer and target-data learning curves for behavioral ransomware detection",
+  "version": "0.5.0",
   "upload_type": "software",
-  "description": "Reproducible tree-stacking ransomware-detection experiments, behavioral parsing, additive explanations and candidate ATT&CK mappings. Includes benchmark, transfer and explicitly retrospective adaptation protocols. Independent human adjudication and verified encryption-onset annotations are not supplied.",
+  "description": "Reproducible evaluation of behavioral classifiers across sandbox report collections. This release adds a seven-size target-data learning curve, per-report predictions, subset identifiers, binomial intervals, a figure, independent rerun checks and an inventory of documented official test-set reuse. EN2025 benign holdout and Zirari ransomware outcomes come from separate collections.",
   "creators": [
     {
       "name": "Panda, Matrupriya Dibyanshu"
